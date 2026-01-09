@@ -9,7 +9,7 @@ function App() {
   return (
     <>
       <h1>Learn react with Chai aur code - Hitesh Choudhary</h1>
-      <p>This is my first react app</p>
+      <p>I would love to change this.</p>
     </>
   )
 }
